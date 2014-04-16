@@ -1,1 +1,1 @@
-Welcome to the jaqet wiki!
+[Sources of inspiration](sources_of_inspiration)

@@ -1,1 +1,1 @@
-[Sources of inspiration](sources_of_inspiration)
+[Sources of inspiration](Sources of inspiration)

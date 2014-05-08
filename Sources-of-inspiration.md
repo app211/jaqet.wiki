@@ -1,3 +1,9 @@
+### Alternative
+
+[YAMJ](https://code.google.com/p/moviejukebox/)
+
+### Other
+
 [MovieThumbs](https://github.com/mdemeyer/MovieThumbs)
 MovieThumbs generates thumbnails for movies and series.
 ![](http://kde-apps.org/CONTENT/content-pre1/157543-1.png)

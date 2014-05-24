@@ -2,6 +2,8 @@
 
 [YAMJ](https://code.google.com/p/moviejukebox/)
 
+[TViXiE](http://www.tvixie.com/) (non opensource)
+
 ### Other
 
 [MovieThumbs](https://github.com/mdemeyer/MovieThumbs)

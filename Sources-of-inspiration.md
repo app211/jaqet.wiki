@@ -6,6 +6,8 @@
 
 [yaDIS](http://yadis.whisperingvault.net/projects/yadis) (non opensource) yet another Dune Index and Skinner) is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.
 
+[10Muse](http://www.10muse.net/)
+
 ### Other
 
 [MovieThumbs](https://github.com/mdemeyer/MovieThumbs)

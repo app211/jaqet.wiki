@@ -25,4 +25,6 @@ TV series browser and tracker application
 
 [TvSeriesOrganizer](https://github.com/rom1504/TvSeriesOrganizer) Application targetting desktop and mobile to organize your tv series
 
-[Nepomuk TV Namer 0.2](http://quickgit.kde.org/?p=nepomuktvnamer.git&a=summary) A command line tool, service, and desktop action to fetch information about TV Shows from thetvdb.com and store it into Nepomuk.
+[Nepomuk TV Namer](http://quickgit.kde.org/?p=nepomuktvnamer.git&a=summary) A command line tool, service, and desktop action to fetch information about TV Shows from thetvdb.com and store it into Nepomuk.
+
+[FileBot](http://www.filebot.net/) FileBot is the ultimate tool for organizing and renaming your movies, tv shows or anime, and music well as downloading subtitles and artwork. It's smart and just works.

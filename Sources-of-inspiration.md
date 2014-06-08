@@ -1,18 +1,22 @@
 ### Alternative
 
+#### Open source
+
 [YAMJ](https://code.google.com/p/moviejukebox/) 
 > Command line tool, written in Java, which recursively scans your video library for video files (AVI, MKV, VIDEO_TS, BluRay, etc.) and analyzes these files in order to extract information like: year, language, subtitles, container, part, fps, audio and video codecs. Other movie and television information like, director, rating, etc. are collected using various plugins for online databases such as IMDb, TheMovieDB, TheTVDB, Allocine, FilmAffinity, FilmWeb, etc. MovieJukebox then generates the indexes in HTML format that are compatible with the media players such as the NMT Popcorn Hour, HDX 1000, etc.
 
 [ThumbGen] (http://thumbgen.org/) 
 > ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
 
-[TViXiE](http://www.tvixie.com/) (non opensource)
+#### Closed source
+
+[TViXiE](http://www.tvixie.com/) 
 > TViXiE is a GUI builder for Media Players currently supporting TViX, NMT (Popcorn Hour, etc...), Western Digital WD TV HD Player, Mede8er and Dune. TViXiE automatically downloads movie/music information and covers and builds a graphical browsing experience for the media player.
 
-[yaDIS](http://yadis.whisperingvault.net/projects/yadis) (non opensource) yet another Dune Index and Skinner) 
+[yaDIS](http://yadis.whisperingvault.net/projects/yadis) yet another Dune Index and Skinner) 
 > yaDIS is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.
 
-[10Muse](http://www.10muse.net/)(non opensource)
+[10Muse](http://www.10muse.net/)
 
 ### Other
 

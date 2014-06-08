@@ -7,6 +7,7 @@
 > ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
 
 [TViXiE](http://www.tvixie.com/) (non opensource)
+> TViXiE is a GUI builder for Media Players currently supporting TViX, NMT (Popcorn Hour, etc...), Western Digital WD TV HD Player, Mede8er and Dune. TViXiE automatically downloads movie/music information and covers and builds a graphical browsing experience for the media player.
 
 [yaDIS](http://yadis.whisperingvault.net/projects/yadis) (non opensource) yet another Dune Index and Skinner) 
 > yaDIS is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.

@@ -1,12 +1,15 @@
 ### Alternative
 
-[YAMJ](https://code.google.com/p/moviejukebox/) is a command line tool, written in Java, which recursively scans your video library for video files (AVI, MKV, VIDEO_TS, BluRay, etc.) and analyzes these files in order to extract information like: year, language, subtitles, container, part, fps, audio and video codecs. Other movie and television information like, director, rating, etc. are collected using various plugins for online databases such as IMDb, TheMovieDB, TheTVDB, Allocine, FilmAffinity, FilmWeb, etc. MovieJukebox then generates the indexes in HTML format that are compatible with the media players such as the NMT Popcorn Hour, HDX 1000, etc.
+[YAMJ](https://code.google.com/p/moviejukebox/) 
+> Command line tool, written in Java, which recursively scans your video library for video files (AVI, MKV, VIDEO_TS, BluRay, etc.) and analyzes these files in order to extract information like: year, language, subtitles, container, part, fps, audio and video codecs. Other movie and television information like, director, rating, etc. are collected using various plugins for online databases such as IMDb, TheMovieDB, TheTVDB, Allocine, FilmAffinity, FilmWeb, etc. MovieJukebox then generates the indexes in HTML format that are compatible with the media players such as the NMT Popcorn Hour, HDX 1000, etc.
 
-[ThumbGen] (http://thumbgen.org/) ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
+[ThumbGen] (http://thumbgen.org/) 
+> ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
 
 [TViXiE](http://www.tvixie.com/) (non opensource)
 
-[yaDIS](http://yadis.whisperingvault.net/projects/yadis) (non opensource) yet another Dune Index and Skinner) is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.
+[yaDIS](http://yadis.whisperingvault.net/projects/yadis) (non opensource) yet another Dune Index and Skinner) 
+> yaDIS is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.
 
 [10Muse](http://www.10muse.net/)(non opensource)
 
@@ -17,14 +20,19 @@ MovieThumbs generates thumbnails for movies and series.
 ![](http://kde-apps.org/CONTENT/content-pre1/157543-1.png)
 
 [Series Watcher](https://gitorious.org/serieswatcher)
-TV series browser and tracker application
+> TV series browser and tracker application
 
-[LibTvdb](http://libtvdb.sourceforge.net) A small library to fetch TV series information from the thetvdb.com web service. 
+[LibTvdb](http://libtvdb.sourceforge.net) 
+> A small library to fetch TV series information from the thetvdb.com web service. 
 
-[libtmdbqt](https://projects.kde.org/projects/playground/network/libtmdbqt/repository) Wrapper library from themoviedb.org.
+[libtmdbqt](https://projects.kde.org/projects/playground/network/libtmdbqt/repository) 
+> Wrapper library from themoviedb.org.
 
-[TvSeriesOrganizer](https://github.com/rom1504/TvSeriesOrganizer) Application targetting desktop and mobile to organize your tv series
+[TvSeriesOrganizer](https://github.com/rom1504/TvSeriesOrganizer) 
+> Application targetting desktop and mobile to organize your tv series
 
-[Nepomuk TV Namer](http://quickgit.kde.org/?p=nepomuktvnamer.git&a=summary) A command line tool, service, and desktop action to fetch information about TV Shows from thetvdb.com and store it into Nepomuk.
+[Nepomuk TV Namer](http://quickgit.kde.org/?p=nepomuktvnamer.git&a=summary) 
+> A command line tool, service, and desktop action to fetch information about TV Shows from thetvdb.com and store it into Nepomuk.
 
-[FileBot](http://www.filebot.net/) FileBot is the ultimate tool for organizing and renaming your movies, tv shows or anime, and music well as downloading subtitles and artwork. It's smart and just works.
+[FileBot](http://www.filebot.net/) 
+> FileBot is the ultimate tool for organizing and renaming your movies, tv shows or anime, and music well as downloading subtitles and artwork. It's smart and just works.

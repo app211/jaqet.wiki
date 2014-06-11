@@ -8,6 +8,9 @@
 [ThumbGen] (http://thumbgen.org/) 
 > ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
 
+[wdtvhelper] (https://github.com/aardvarkk/wdtvhelper) 
+> Downloads information for use with the WDTV Live Hub
+
 #### Closed source
 
 [TViXiE](http://www.tvixie.com/) 
@@ -24,8 +27,8 @@
 ### Other
 
 [MovieThumbs](https://github.com/mdemeyer/MovieThumbs)
-MovieThumbs generates thumbnails for movies and series.
-![](http://kde-apps.org/CONTENT/content-pre1/157543-1.png)
+> MovieThumbs generates thumbnails for movies and series.
+
 
 [Series Watcher](https://gitorious.org/serieswatcher)
 > TV series browser and tracker application

@@ -16,6 +16,9 @@
 [yaDIS](http://yadis.whisperingvault.net/projects/yadis) yet another Dune Index and Skinner) 
 > yaDIS is a free application which allows to generate a very nice interface in order to present your collection of movies and tv shows on HDI Dune players.
 
+[hubflowapp](http://www.hubflowapp.com/index.html)
+> HubFlow is an application that retrieves from the net posters and data about movies and TV series. Your media player will display all the information (actors, directors, overview, release date...), the posters and backdrops.
+
 [10Muse](http://www.10muse.net/)
 
 ### Other

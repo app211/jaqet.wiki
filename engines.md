@@ -1,3 +1,5 @@
 ### TVix
 
-[media players](media players)
+[TVix](http://www.tvixbox.net/)
+
+### TizzBird

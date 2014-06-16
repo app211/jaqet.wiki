@@ -11,6 +11,12 @@
 [wdtvhelper] (https://github.com/aardvarkk/wdtvhelper) 
 > Downloads information for use with the WDTV Live Hub
 
+[wdtvhelper] (https://github.com/aardvarkk/wdtvhelper) 
+> Downloads information for use with the WDTV Live Hub
+
+[myCollections ] (http://mycollections.codeplex.com/) 
+> myCollections will help you to catalog  and manage all you numeric collections (Movies, Music, Games...). Covers and Background Generation for most of the multimedia devices (Tvix, Dune, XBMC…)
+
 #### Closed source
 
 [TViXiE](http://www.tvixie.com/) 

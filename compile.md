@@ -5,3 +5,10 @@
 dlltool -D MediaInfo.dll -d MediaInfo.def -l MediaInfo.lib
 
 sudo apt-get install libmediainfo-dev
+
+### zlib
+
+Build zlib on Windows
+
+C:\Tools\zlib\zlib-1.2.8> set PATH=C:\MinGW\bin;%PATH%  
+C:\Tools\zlib\zlib-1.2.8> C:\MinGW\bin\mingw32-make.exe -fwin32/Makefile.gcc

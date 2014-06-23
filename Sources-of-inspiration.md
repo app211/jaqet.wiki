@@ -11,6 +11,9 @@
 [wdtvhelper] (https://github.com/aardvarkk/wdtvhelper) 
 > Downloads information for use with the WDTV Live Hub
 
+[MediaElch] (http://www.kvibes.de/en/mediaelch/) 
+> Manager all your movies, tv shows and concerts. Import new files and rename them automatically rename. ([src](https://github.com/Komet/MediaElch))
+
 [myCollections ] (http://mycollections.codeplex.com/) 
 > myCollections will help you to catalog  and manage all you numeric collections (Movies, Music, Games...). Covers and Background Generation for most of the multimedia devices (Tvix, Dune, XBMC…)
 

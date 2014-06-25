@@ -6,7 +6,7 @@
 > Command line tool, written in Java, which recursively scans your video library for video files (AVI, MKV, VIDEO_TS, BluRay, etc.) and analyzes these files in order to extract information like: year, language, subtitles, container, part, fps, audio and video codecs. Other movie and television information like, director, rating, etc. are collected using various plugins for online databases such as IMDb, TheMovieDB, TheTVDB, Allocine, FilmAffinity, FilmWeb, etc. MovieJukebox then generates the indexes in HTML format that are compatible with the media players such as the NMT Popcorn Hour, HDX 1000, etc.
 
 [ThumbGen] (http://thumbgen.org/) 
-> ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI ([src](http://thumbgen.codeplex.com/))
+> ThumbGen collects media information, movie information, covers, backgrounds, fanarts and builds rich-content, ready to use static images for any media player able to steer an image-based GUI. ([src](http://thumbgen.codeplex.com/))
 
 [wdtvhelper] (https://github.com/aardvarkk/wdtvhelper) 
 > Downloads information for use with the WDTV Live Hub
@@ -14,8 +14,11 @@
 [MediaElch] (http://www.kvibes.de/en/mediaelch/) 
 > Manager all your movies, tv shows and concerts. Import new files and rename them automatically rename. ([src](https://github.com/Komet/MediaElch))
 
-[myCollections ] (http://mycollections.codeplex.com/) 
+[myCollections] (http://mycollections.codeplex.com/) 
 > myCollections will help you to catalog  and manage all you numeric collections (Movies, Music, Games...). Covers and Background Generation for most of the multimedia devices (Tvix, Dune, XBMC…)
+
+[Dune Explorer 2](http://www.homecinema-fr.com/forum/multimedia-materiels-lecteurs-et-box/dune-explorer-2-sujet-officiel-t29935947.html)
+>  Dune Explorer 2 allows you to generate easily icons and synopsis for your entire movie collection. ([src](http://sourceforge.net/projects/duneexplorer2/))
 
 #### Closed source
 

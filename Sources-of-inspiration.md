@@ -28,6 +28,9 @@
 [hubflowapp](http://www.hubflowapp.com/index.html)
 > HubFlow is an application that retrieves from the net posters and data about movies and TV series. Your media player will display all the information (actors, directors, overview, release date...), the posters and backdrops.
 
+[DuneX](http://www.dunexapp.com/)
+> DuneX scan your media player movies and automatically get your movie information from internet with poster, backdrop, director, actors
+
 [10Muse](http://www.10muse.net/)
 
 ### Other

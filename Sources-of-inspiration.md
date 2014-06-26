@@ -17,12 +17,15 @@
 [myCollections] (http://mycollections.codeplex.com/) 
 > myCollections will help you to catalog  and manage all you numeric collections (Movies, Music, Games...). Covers and Background Generation for most of the multimedia devices (Tvix, Dune, XBMC…)
 
+[SheetMaker](http://www.bunyipawonga.org/sheetmaker/index.php)
+>  SheetMaker for Linux (SML) is a set of GUI programs to generate moviesheets and thumbnails for use with many Media Players.
+
 [Dune Explorer 2](http://www.homecinema-fr.com/forum/multimedia-materiels-lecteurs-et-box/dune-explorer-2-sujet-officiel-t29935947.html)
 >  Dune Explorer 2 allows you to generate easily icons and synopsis for your entire movie collection. ([src](http://sourceforge.net/projects/duneexplorer2/))
 
 #### Closed source
 
-[TViXiE](http://www.tvixie.com/) 
+[TViXiE](http://www.bunyipawonga.org/sheetmaker/index.php) 
 > TViXiE is a GUI builder for Media Players currently supporting TViX, NMT (Popcorn Hour, etc...), Western Digital WD TV HD Player, Mede8er and Dune. TViXiE automatically downloads movie/music information and covers and builds a graphical browsing experience for the media player.
 
 [yaDIS](http://yadis.whisperingvault.net/projects/yadis) yet another Dune Index and Skinner) 

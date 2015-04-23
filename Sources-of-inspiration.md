@@ -25,7 +25,7 @@
 
 #### Closed source
 
-[TViXiE](http://www.bunyipawonga.org/sheetmaker/index.php) 
+[TViXiE](http://www.tvixie.com/) 
 > TViXiE is a GUI builder for Media Players currently supporting TViX, NMT (Popcorn Hour, etc...), Western Digital WD TV HD Player, Mede8er and Dune. TViXiE automatically downloads movie/music information and covers and builds a graphical browsing experience for the media player.
 
 [yaDIS](http://yadis.whisperingvault.net/projects/yadis) yet another Dune Index and Skinner) 

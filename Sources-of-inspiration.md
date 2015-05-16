@@ -43,7 +43,10 @@
 
 [Tellico](http://tellico-project.org/)
 > Tellico makes it easy to track your books, videos, music, even your wine and anything else. A simple and intuitive interface shows cover images, groupings, and any detail you want. Grab information from many popular Internet sites, including IMDB.com, Amazon.com, and most libraries.
-   
+
+[Macaw-Movies](https://macawmovies.wordpress.com/)
+> An open movie organizer
+
 [MovieThumbs](https://github.com/mdemeyer/MovieThumbs)
 > MovieThumbs generates thumbnails for movies and series.
 
